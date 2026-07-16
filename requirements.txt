@@ -1,0 +1,50 @@
+# Core
+python==3.12.0
+numpy==1.26.0
+pandas==2.2.0
+opencv-python==4.9.0.80
+Pillow==10.2.0
+tqdm==4.66.2
+loguru==0.7.2
+python-dotenv==1.0.1
+pydantic==2.6.0
+pydantic-settings==2.1.0
+
+# Deep Learning
+torch==2.2.0
+torchvision==0.17.0
+insightface==0.7.3
+onnxruntime==1.17.1
+onnxruntime-gpu==1.17.1
+
+# Backend
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.7
+aiofiles==23.2.1
+websockets==12.0
+
+# Frontend
+streamlit==1.31.1
+
+# Visualization
+plotly==5.19.0
+matplotlib==3.8.3
+seaborn==0.13.2
+kaleido==0.2.1
+
+# Reports
+reportlab==4.1.0
+openpyxl==3.1.2
+xlsxwriter==3.2.0
+
+# Testing
+pytest==8.0.1
+pytest-asyncio==0.23.5
+httpx==0.27.0
+pytest-cov==4.1.0
+
+# Utilities
+scikit-learn==1.4.1
+scipy==1.12.0
+requests==2.31.0

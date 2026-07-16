@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Virtual Environment
+venv/
+.env
+.venv/
+
+# Data
+data/embeddings/*
+data/unknown_faces/*
+data/reports/*
+data/uploads/*
+data/*.db
+!data/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML Models
+*.onnx
+*.pt
+*.pth
+*.pkl
+!models/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Reports
+*.pdf
+*.csv
+*.xlsx
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Misc
+*.tmp
+*.bak
+*.log
